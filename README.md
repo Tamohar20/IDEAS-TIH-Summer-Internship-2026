@@ -16,7 +16,7 @@ This repository contains my summer internship project at **IDEAS (Institute of D
 Analyzed store-wise revenue patterns, department performance, holiday impacts, and seasonal trends from a retail sales dataset.
 
 **Key Findings**:
-- **Store Performance**: Store 32 leads with ₹303.22M revenue, while Store 2 is lowest at ₹27.38M
+- **Store Performance**: Store 32 leads with 303.22M revenue, while Store 2 is lowest at 27.38M
 - **Holiday Impact**: Holiday weeks see ~60% higher sales compared to non-holiday weeks
 - **Seasonal Trends**: November recorded highest average sales; May recorded lowest
 - **Department Stability**: Department 13 most consistent (CV: 0.771), Department 17 most volatile (CV: 0.799)
@@ -42,7 +42,7 @@ Applied unsupervised K-Means clustering to the Scikit-Learn Digits dataset (1,79
 
 ## Tools & Libraries Used
 
-- **Python 3.x**
+- **Python 3.14.5**
 - **Pandas**: Data manipulation, grouping, aggregation
 - **NumPy**: Numerical computations and array operations
 - **Matplotlib & Seaborn**: Data visualization and statistical plots
